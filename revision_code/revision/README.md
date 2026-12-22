@@ -14,4 +14,4 @@ in this order, (or set the environment variable `REPO` to it).
 | `figures.py` | Figures 2 to 4 (600 dpi PNG and vector PDF; it also draws an unused rolling-RMSE figure) | seconds |
 
 `out/` holds the stored results, so the tables can be recomputed without re-running the LSTM.
-The univariate LSTM and the monthly comparison are Steps 21 and 22 of the thesis code (Appendix 2).
+`thesis_steps21_22.py` holds Steps 21 and 22 of the thesis code (Appendix 2): the univariate benchmarks and the monthly check. They continue the notebook, so run its Steps 1 to 20 first.
