@@ -2,8 +2,7 @@
 
 Scripts for the analyses added in the revised article. They read `merged_data_clean.csv` and
 `forecasts_k1000.csv` from the repository root, apply the same CPI release-date alignment as Step 2
-of the notebook, and use the same package versions (`requirements.txt`). Run them from the repository root
-in this order, (or set the environment variable `REPO` to it).
+of the notebook, and use the same package versions (`requirements.txt`). Run them from the revision_code folder with REPO pointing to the repository root, in this order, for example cd revision_code and then REPO=.. python revision/analysis.py.
 
 | Script | Article output | Run time (CPU) |
 |--------|----------------|----------------|
